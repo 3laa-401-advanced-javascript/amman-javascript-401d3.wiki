@@ -3,8 +3,13 @@ A Linked List is a sequence of Nodes that are connected/linked to each other and
 
 two types of Linked Listed node
 -singly
+
 -doubly
+
 Singly-linked list means that there is only one reference, and the reference points to the next node in a linked list
+
+
+
 A Doubly linked list means that there is a reference to both the Next and Previous node.
 
 Next - Each node contains a property called Next. This property contains the reference to the next node.
