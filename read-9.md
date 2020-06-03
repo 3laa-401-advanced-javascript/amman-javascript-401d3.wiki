@@ -3,6 +3,7 @@
 ### router.param
 Adds callback triggers to route parameters and its a part of the URL that will change based on the object we want to display
 >the route. params take a name and a callback.
+
  there are 4 types of router. param 
 1. req, the request object.
 1. res, the response object.
