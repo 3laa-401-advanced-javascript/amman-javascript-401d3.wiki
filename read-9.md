@@ -17,26 +17,45 @@ Middleware (also called pre and post hooks) are functions which are passed contr
 
 for example:
 `schema.pre('find',function())`
+
 `schema.pre('findOne',function())`
 
 
 
 there are 4 types of mongoose middleware
+
 1.validate
+
 1.save
+
 1.remove
+
 1.updateOne
+
 1.deleteOne
-also there's  types of mongoose middleware using this keywords
+
+also there are types of mongoose middleware using this keyword
+
 1.count
+
 1.delete any
+
 1.delete one
+
 1.find
+
 1.findOne
+
 1.findOneAndDelete
+
 1.findOneAndRemove
+
 1.findOneAndUpdate
+
 1.remove
+
 1.update
+
 1.updateOne
+
 1.update any
