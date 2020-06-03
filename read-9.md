@@ -13,9 +13,13 @@ Adds callback triggers to route parameters and its a part of the URL that will c
 
 # mongoose middleware
 Middleware (also called pre and post hooks) are functions which are passed control during execution of asynchronous  functions also  inject logic at various points in the lifecycle of a data record
+
+
 for example:
 `schema.pre('find',function())`
 `schema.pre('findOne',function())`
+
+
 
 there are 4 types of mongoose middleware
 1.validate
