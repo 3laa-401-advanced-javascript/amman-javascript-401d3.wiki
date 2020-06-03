@@ -24,15 +24,13 @@ for example:
 
 there are 4 types of mongoose middleware
 
-1.validate
+1. document middleware
 
-1.save
+1. model middleware
 
-1.remove
+1.aggregate middleware
 
-1.updateOne
-
-1.deleteOne
+1.query middleware
 
 also there are types of mongoose middleware using this keyword
 
