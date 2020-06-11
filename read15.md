@@ -2,7 +2,7 @@
 Binary Tree is a special data structure used for data storage purposes. A binary tree has a special condition that each node can have a maximum of two children. 
 >A binary tree has the benefits of both an ordered array and a linked list as search is as quick as in a sorted array and insertion or deletion operation are as fast as in linked list
 
-terms in tree
+# terms in tree
 
 Path − Path refers to the sequence of nodes along the edges of a tree.
 
@@ -16,5 +16,7 @@ Leaf − The node which does not have any child node is called the leaf node.
 
 # Depth First
 Pre-order: root >> left >> right
+
 In-order: left >> root >> right
+
 Post-order: left >> right >> root
