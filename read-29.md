@@ -2,7 +2,6 @@
 
 ### react-router
 React Router, and dynamic client-side routing allows us to build a single-page web application with navigation without the page refreshing as the user navigates. React Router uses component structure to call components which display the appropriate information
-### react-router
 
 ### composition
  It's how we build components from other components, of varying complexity and specialization through props. Depending on how generalized these components are they can be used in building many other components
