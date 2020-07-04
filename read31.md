@@ -11,4 +11,7 @@ it helps us to solve many problems such as
 use state: is a Hook that allows you to have state variables in functional components. There are two types of components in React
 
 ### use effect
-lets u do side effects in your function component 
+It allows us to run a function based on whether something changed. useEffect also allows us to combine componentDidMount and componentDidUpdate
+
+### react hooks life cycle
+![](https://miro.medium.com/max/2500/1*2-4XCBNspIBTWKE1E5vmmw.png)
