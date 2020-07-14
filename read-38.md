@@ -10,45 +10,21 @@ Three different kinds of actions:
   - The reducers may handle this action by resetting isFetching. Additionally, some reducers may want to store the error message so the UI can display it.
 
 
-## Using Redux actions to connect to **remote APIs** via Thunk Middleware
+## Using Redux actions to connect to **remote APIs** using  Middleware
 
-Action generators **return a function**:
-```
-const get = (payload) => {
-  return {
-    type: 'GET',
-    payload: payload
-  }
-}
-```
 - Must perform asynchronous action before dispatching to reducer.
 
 - The action you dispatch from your **React App** returns a function.
 
 - Not an actual action object, which is what Redux expects and requires.
 
-```
-let api = 'https://api.mockable.io/api/v1/stuff';
-
-export const get = () => dispatch => {
-  return utils.fetchData(api).then(records => {
-    dispatch(getAction(records));
-  });
-};
-
-const getAction = payload => {
-  return {
-    type: 'GET',
-    payload: payload,
-  };
-};
-```
 - Implement redux middleware: `“thunk”`
 
 - **Inspects** every dispatched action
 
 
 ## Asynchronous Redux Actions Using Redux Thunk
+
 #### Installation & Setup
 ```
 $ yarn add redux-thunk
