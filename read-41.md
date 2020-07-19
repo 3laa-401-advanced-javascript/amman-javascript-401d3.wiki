@@ -9,9 +9,9 @@ in response to user actions, network responses, the props are the variables that
 difference that they are not passed as parameters.**
 
 
-React Native apps helps when you want to develop something that as of now exists, with the functions that are a little above the average class. But, with regards to trendy apps (that include AR/VR, IoT, Big Data Mining), cross-platform applications lack technical capacities to acknowledge what you need. However, native languages and IDEs have endless tech capacities and heaps of stuff could be developed on them.
+**React Native apps helps when you want to develop something that as of now exists, with the functions that are a little above the average class. But, with regards to trendy apps (that include AR/VR, IoT, Big Data Mining), cross-platform applications lack technical capacities to acknowledge what you need. However, native languages and IDEs have endless tech capacities and heaps of stuff could be developed on them.**
 
-8 Famous Apps Built with React Native:
+Famous Apps Built with React Native:
 
 1. Facebook
 
