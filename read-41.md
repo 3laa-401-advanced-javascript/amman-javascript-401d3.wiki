@@ -15,19 +15,9 @@ Why Use React Native?
 JavaScript: There is no need to know the languages used for platform-specific application development, as React Native uses only JavaScript, probably the most popular programming language right now, for the development of mobile applications.
 
 Performance: React Native enables speedy development of mobile applications since a similar code is used for applications for both platforms. It also facilitates a hot reloading feature that makes sure that small changes done to the application are immediately visible to the developer.
+### expo
 
-
-Large Developers’ Community: A huge developers’ community ensures that all the queries are resolved in time and therefore, adequate support is available for the React Native framework.
-
-
-It Keeps Getting Better: The aforementioned community also keeps updating React Native with new functionalities and making sure that bugs do not occur.
-Used by Many Companies: Though the framework is relatively new, many companies have already migrated the applications to this framework. Additional companies are looking to use the framework to speed up the process of development and maintenance.
-
-Excellent Career Opportunities: React Native has become very popular lately due to advantages like cross-compatibility. Consequently, this popularity has led to high demand for React Native developers.**
-
-Just take care of the prerequisites:
-
-JavaScript
+ is a toolchain built around React Native to help you quickly start an app. It provides a set of tools that simplify the development and testing of React Native app and arms you with the components of users interface and services that are usually available in third-party native React Native components
 React
 
 ![image](https://blog.qiotic.com/wp-content/uploads/2019/03/react-native.png)
